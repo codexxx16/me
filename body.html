@@ -1,132 +1,137 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<style>
-  * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-  }
-  body {
-    background-color: #0a0a0a;
-    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-    color: #e0e0e0;
-    line-height: 1.5;
-    padding: 2rem;
-  }
-  .container {
-    max-width: 1000px;
-    margin: 0 auto;
-  }
-  h1, h2, h3 {
-    font-weight: 500;
-    letter-spacing: -0.02em;
-  }
-  h1 {
-    font-size: 2.5rem;
-    margin-bottom: 0.5rem;
-    color: #ffffff;
-  }
-  h2 {
-    font-size: 1.5rem;
-    margin: 2rem 0 1rem 0;
-    border-left: 3px solid #3b82f6;
-    padding-left: 1rem;
-  }
-  .bio {
-    background: #111111;
-    padding: 1.5rem;
-    border-radius: 1rem;
-    margin: 1.5rem 0;
-    border: 1px solid #222;
-  }
-  .marquee-container {
-    background: #0f0f0f;
-    border-radius: 1rem;
-    padding: 1rem;
-    border: 1px solid #222;
-    overflow: hidden;
-    white-space: nowrap;
-    margin: 1.5rem 0;
-  }
-  .marquee {
-    display: inline-block;
-    animation: scroll 30s linear infinite;
-  }
-  .marquee span {
-    display: inline-block;
-    margin: 0 1.5rem;
-    font-size: 1.2rem;
-    font-weight: 500;
-    color: #ccc;
-  }
-  .marquee i {
-    margin-right: 0.5rem;
-    font-style: normal;
-    font-weight: 600;
-    color: #3b82f6;
-  }
-  @keyframes scroll {
-    0% { transform: translateX(0); }
-    100% { transform: translateX(-50%); }
-  }
-  .card-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 1.5rem;
-    margin: 1.5rem 0;
-  }
-  .card {
-    background: #111111;
-    border: 1px solid #222;
-    border-radius: 1rem;
-    padding: 1.5rem;
-  }
-  .card h3 {
-    font-size: 1.25rem;
-    margin-bottom: 0.25rem;
-    color: #fff;
-  }
-  .card .period {
-    font-size: 0.85rem;
-    color: #888;
-    margin-bottom: 1rem;
-  }
-  ul {
-    list-style: none;
-    padding-left: 0;
-  }
-  li {
-    margin-bottom: 0.5rem;
-    padding-left: 1.2rem;
-    position: relative;
-  }
-  li::before {
-    content: "—";
-    position: absolute;
-    left: 0;
-    color: #3b82f6;
-  }
-  .two-columns {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 2rem;
-    margin: 1.5rem 0;
-  }
-  .footer-quote {
-    text-align: center;
-    margin-top: 3rem;
-    padding-top: 1.5rem;
-    border-top: 1px solid #222;
-    font-style: italic;
-    color: #888;
-  }
-  @media (max-width: 640px) {
-    body { padding: 1rem; }
-    .two-columns { grid-template-columns: 1fr; gap: 1rem; }
-    h1 { font-size: 1.8rem; }
-  }
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Full Stack Developer & AI Engineer | Portfolio</title>
+  <!-- Simple Icons CDN for SVG icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/simple-icons@9.16.0/dist/simple-icons.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      background-color: #0a0a0a;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      color: #e0e0e0;
+      line-height: 1.5;
+      padding: 2rem;
+    }
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+    h1, h2, h3 {
+      font-weight: 500;
+      letter-spacing: -0.02em;
+    }
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+      color: #ffffff;
+    }
+    h2 {
+      font-size: 1.5rem;
+      margin: 2rem 0 1rem 0;
+      border-left: 3px solid #3b82f6;
+      padding-left: 1rem;
+    }
+    .bio {
+      background: #111111;
+      padding: 1.5rem;
+      border-radius: 1rem;
+      margin: 1.5rem 0;
+      border: 1px solid #222;
+    }
+    .marquee-container {
+      background: #0f0f0f;
+      border-radius: 1rem;
+      padding: 1rem;
+      border: 1px solid #222;
+      overflow: hidden;
+      white-space: nowrap;
+      margin: 1.5rem 0;
+    }
+    .marquee {
+      display: inline-block;
+      animation: scroll 30s linear infinite;
+    }
+    .marquee-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      margin: 0 1.5rem;
+      font-size: 1rem;
+      font-weight: 500;
+    }
+    .marquee-item svg {
+      width: 1.4rem;
+      height: 1.4rem;
+      fill: #3b82f6;
+    }
+    @keyframes scroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+      margin: 1.5rem 0;
+    }
+    .card {
+      background: #111111;
+      border: 1px solid #222;
+      border-radius: 1rem;
+      padding: 1.5rem;
+    }
+    .card h3 {
+      font-size: 1.25rem;
+      margin-bottom: 0.25rem;
+      color: #fff;
+    }
+    .card .period {
+      font-size: 0.85rem;
+      color: #888;
+      margin-bottom: 1rem;
+    }
+    ul {
+      list-style: none;
+      padding-left: 0;
+    }
+    li {
+      margin-bottom: 0.5rem;
+      padding-left: 1.2rem;
+      position: relative;
+    }
+    li::before {
+      content: "—";
+      position: absolute;
+      left: 0;
+      color: #3b82f6;
+    }
+    .two-columns {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+      margin: 1.5rem 0;
+    }
+    .footer-quote {
+      text-align: center;
+      margin-top: 3rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #222;
+      font-style: italic;
+      color: #888;
+    }
+    @media (max-width: 640px) {
+      body { padding: 1rem; }
+      .two-columns { grid-template-columns: 1fr; gap: 1rem; }
+      h1 { font-size: 1.8rem; }
+    }
+  </style>
 </head>
 <body>
 <div class="container">
@@ -135,49 +140,44 @@
 <p style="color: #aaa; margin-bottom: 1rem;">Masvingo, Zimbabwe · 21 years old · 1.9m · Basketball · 10km runner</p>
 
 <div class="bio">
-  Driven by solving real-world problems through code. On and off the court — consistency, endurance, and the will to push through. Whether optimizing a full-stack system, integrating an LLM into fintech, or running a 10km, I believe in rapid learning and discipline.
+  Driven by solving real-world problems through code. On and off the court — consistency, endurance, and the will to push through. Whether optimising a full-stack system, integrating an LLM into fintech, or running a 10km, I believe in rapid learning and discipline.
 </div>
 
 <h2>Technical Arsenal</h2>
 <div class="marquee-container">
   <div class="marquee">
-    <span><i>▶</i> Next.js</span>
-    <span><i>▶</i> React</span>
-    <span><i>▶</i> TypeScript</span>
-    <span><i>▶</i> Python</span>
-    <span><i>▶</i> Kotlin</span>
-    <span><i>▶</i> Java</span>
-    <span><i>▶</i> Tailwind CSS</span>
-    <span><i>▶</i> Framer Motion</span>
-    <span><i>▶</i> PostgreSQL</span>
-    <span><i>▶</i> MongoDB</span>
-    <span><i>▶</i> Prisma</span>
-    <span><i>▶</i> OAuth</span>
-    <span><i>▶</i> Telegram API</span>
-    <span><i>▶</i> Unity</span>
-    <span><i>▶</i> Godot</span>
-    <span><i>▶</i> Cybersecurity</span>
-    <span><i>▶</i> Server Management</span>
-    <span><i>▶</i> AI/LLM Integration</span>
+    <!-- SVG icons using simple-icons CDN; duplicate for seamless loop -->
+    <span class="marquee-item"><svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M11.998 24zM12 0L0 4.8v14.4L12 24l12-4.8V4.8L12 0zm6.9 6.9l-6.9 2.6-6.9-2.6 6.9-2.6 6.9 2.6zm-7.5 4.4l5.9-2.3v2.2l-5.9 2.3v-2.2zm0 4.5l5.9-2.3v2.2l-5.9 2.3v-2.2zm-6.3-6.9v5.9l-1.2-.5V8.4l1.2.5zm0 7.4v2.5l-1.2-.5v-2.5l1.2.5zm1.2 1.2l1.2.5v2.2l-1.2-.5v-2.2zm6.3-1.2l1.2.5v2.2l-1.2-.5v-2.2z"/></svg> Next.js</span>
+    <span class="marquee-item"><svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm0 22.03c-5.514 0-9.99-4.476-9.99-9.99 0-5.514 4.476-9.99 9.99-9.99 5.514 0 9.99 4.476 9.99 9.99 0 5.514-4.476 9.99-9.99 9.99z"/><path d="M12 5.6c-3.5 0-6.4 2.9-6.4 6.4s2.9 6.4 6.4 6.4 6.4-2.9 6.4-6.4-2.9-6.4-6.4-6.4zm0 10.9c-2.5 0-4.5-2-4.5-4.5s2-4.5 4.5-4.5 4.5 2 4.5 4.5-2 4.5-4.5 4.5z"/></svg> React</span>
+    <span class="marquee-item"><svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M0 12v12h24V0H0v12zm19.2-7.2h2.4v2.4h-2.4V4.8zm-2.4 9.6H7.2v-2.4h9.6v2.4zM4.8 4.8h2.4v2.4H4.8V4.8zm0 14.4H2.4v-2.4h2.4v2.4zM19.2 19.2h-2.4v-2.4h2.4v2.4z"/></svg> TypeScript</span>
+    <span class="marquee-item"><svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm0 22.03c-5.514 0-9.99-4.476-9.99-9.99 0-5.514 4.476-9.99 9.99-9.99 5.514 0 9.99 4.476 9.99 9.99 0 5.514-4.476 9.99-9.99 9.99z"/><path d="M12 5.6c-3.5 0-6.4 2.9-6.4 6.4s2.9 6.4 6.4 6.4 6.4-2.9 6.4-6.4-2.9-6.4-6.4-6.4zm0 10.9c-2.5 0-4.5-2-4.5-4.5s2-4.5 4.5-4.5 4.5 2 4.5 4.5-2 4.5-4.5 4.5z"/></svg> Python</span>
+    <span class="marquee-item">Kotlin</span>
+    <span class="marquee-item">Java</span>
+    <span class="marquee-item">Tailwind CSS</span>
+    <span class="marquee-item">Framer Motion</span>
+    <span class="marquee-item">PostgreSQL</span>
+    <span class="marquee-item">MongoDB</span>
+    <span class="marquee-item">Prisma</span>
+    <span class="marquee-item">OAuth</span>
+    <span class="marquee-item">Telegram API</span>
+    <span class="marquee-item">Unity</span>
+    <span class="marquee-item">Godot</span>
     <!-- duplicate for seamless loop -->
-    <span><i>▶</i> Next.js</span>
-    <span><i>▶</i> React</span>
-    <span><i>▶</i> TypeScript</span>
-    <span><i>▶</i> Python</span>
-    <span><i>▶</i> Kotlin</span>
-    <span><i>▶</i> Java</span>
-    <span><i>▶</i> Tailwind CSS</span>
-    <span><i>▶</i> Framer Motion</span>
-    <span><i>▶</i> PostgreSQL</span>
-    <span><i>▶</i> MongoDB</span>
-    <span><i>▶</i> Prisma</span>
-    <span><i>▶</i> OAuth</span>
-    <span><i>▶</i> Telegram API</span>
-    <span><i>▶</i> Unity</span>
-    <span><i>▶</i> Godot</span>
-    <span><i>▶</i> Cybersecurity</span>
-    <span><i>▶</i> Server Management</span>
-    <span><i>▶</i> AI/LLM Integration</span>
+    <span class="marquee-item">Next.js</span>
+    <span class="marquee-item">React</span>
+    <span class="marquee-item">TypeScript</span>
+    <span class="marquee-item">Python</span>
+    <span class="marquee-item">Kotlin</span>
+    <span class="marquee-item">Java</span>
+    <span class="marquee-item">Tailwind CSS</span>
+    <span class="marquee-item">Framer Motion</span>
+    <span class="marquee-item">PostgreSQL</span>
+    <span class="marquee-item">MongoDB</span>
+    <span class="marquee-item">Prisma</span>
+    <span class="marquee-item">OAuth</span>
+    <span class="marquee-item">Telegram API</span>
+    <span class="marquee-item">Unity</span>
+    <span class="marquee-item">Godot</span>
   </div>
 </div>
 
